@@ -1,0 +1,5 @@
+# DAS7001 - Big Data for Enterprise
+
+MSc Data Science | Semester 2 | 2024-25
+
+Assessment files for this module.
